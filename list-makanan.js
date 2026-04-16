@@ -67,7 +67,7 @@ export const makanan = [
     menu: {
       minuman: "Teh tawar",
       makanan: "Seblak Paket 10k",
-      harga: 10000
+      harga: 13000
     },
     rating: 4.3
   },
